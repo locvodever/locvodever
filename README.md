@@ -19,12 +19,12 @@ Angular developer from Vietnam, 8+ years (v5 → v20). I've shipped for teams in
 
 ### My radar repos
 
+- [yuhonas/free-exercise-db](https://github.com/yuhonas/free-exercise-db) - 800+ public-domain exercises as JSON; ready seed data for a fitness app
 - [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) - Shared memory hub for agents: chat, skills, LLM wiki and code graph in one place
 - [backnotprop/pstack](https://github.com/backnotprop/pstack) - Skills and principles for rigorous AI-assisted engineering; worth mining for my own skills
 - [openng-org/optimus-ui](https://github.com/openng-org/optimus-ui) - MIT continuation of PrimeNG v21; my fallback if PrimeNG licensing gets in the way
 - [openng-org/icons](https://github.com/openng-org/icons) - Icon set from the openng-org team behind optimus-ui
-- [O2sa/primeng](https://github.com/O2sa/primeng) - A PrimeNG fork I came across while weighing alternatives
 
-[All 19 on the radar](RADAR.md)
+[All 20 on the radar](RADAR.md)
 
 <!-- radar:end -->

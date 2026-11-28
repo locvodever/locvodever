@@ -1,5 +1,21 @@
 [
   {
+    "repo": "yuhonas/free-exercise-db",
+    "url": "https://github.com/yuhonas/free-exercise-db",
+    "description": "Open Public Domain Exercise Dataset in JSON format, over 800 exercises with a browsable public searchable frontend",
+    "language": "Vue",
+    "license": "Unlicense",
+    "stars": 2199,
+    "private": false,
+    "archived": false,
+    "why": "800+ public-domain exercises as JSON; ready seed data for a fitness app",
+    "tags": [
+      "dataset",
+      "fitness"
+    ],
+    "added": "2026-11-28"
+  },
+  {
     "repo": "TencentCloud/TencentDB-Agent-Memory",
     "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
     "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
