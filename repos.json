@@ -112,6 +112,22 @@
     "added": "2026-11-28"
   },
   {
+    "repo": "libreearth/gimp-mcp",
+    "url": "https://github.com/libreearth/gimp-mcp",
+    "description": "Gimp MCP Server",
+    "language": "Python",
+    "license": "GPL-3.0",
+    "stars": 126,
+    "private": false,
+    "archived": false,
+    "why": "Another GIMP MCP server I looked at",
+    "tags": [
+      "image",
+      "mcp"
+    ],
+    "added": "2026-11-28"
+  },
+  {
     "repo": "jub0t/Concat",
     "url": "https://github.com/jub0t/Concat",
     "description": "The open-source CapCut alternative.",
