@@ -128,6 +128,22 @@
     "added": "2026-11-28"
   },
   {
+    "repo": "LukeMathWalker/cargo-chef",
+    "url": "https://github.com/LukeMathWalker/cargo-chef",
+    "description": "A cargo-subcommand to speed up Rust Docker builds using Docker layer caching.",
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "stars": 2758,
+    "private": false,
+    "archived": false,
+    "why": "Caches Rust dependencies in a Docker layer so rebuilds stay fast",
+    "tags": [
+      "docker",
+      "rust"
+    ],
+    "added": "2026-11-28"
+  },
+  {
     "repo": "libreearth/gimp-mcp",
     "url": "https://github.com/libreearth/gimp-mcp",
     "description": "Gimp MCP Server",

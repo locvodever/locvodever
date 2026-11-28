@@ -25,6 +25,6 @@ Angular developer from Vietnam, 8+ years (v5 → v20). I've shipped for teams in
 - [transact-rs/sqlx](https://github.com/transact-rs/sqlx) - Async Rust SQL with compile-time checked queries and no DSL
 - [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) - Shared memory hub for agents: chat, skills, LLM wiki and code graph in one place
 
-[All 31 on the radar](RADAR.md)
+[All 32 on the radar](RADAR.md)
 
 <!-- radar:end -->
