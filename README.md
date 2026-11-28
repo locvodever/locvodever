@@ -25,6 +25,6 @@ Angular developer from Vietnam, 8+ years (v5 → v20). I've shipped for teams in
 - [raficharm/generative-manim](https://github.com/raficharm/generative-manim) - Prompt-to-video generation for Manim-style explainer clips
 - [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) - Connects IDA Pro to an LLM over MCP for AI-assisted reverse engineering
 
-[All 30 on the radar](RADAR.md)
+[All 29 on the radar](RADAR.md)
 
 <!-- radar:end -->

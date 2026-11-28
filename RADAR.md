@@ -3,7 +3,7 @@
 Repos worth remembering, collected day by day: what each one is, and why I saved it.
 Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't edit this file by hand.
 
-**30 repos** · tags: [3d](#3d) (1) · [agents](#agents) (10) · [angular](#angular) (3) · [animation](#animation) (2) · [awesome-list](#awesome-list) (2) · [browser-automation](#browser-automation) (1) · [ci](#ci) (1) · [claude-plugins](#claude-plugins) (2) · [claude-skills](#claude-skills) (6) · [collaboration](#collaboration) (1) · [database](#database) (1) · [dataset](#dataset) (1) · [design](#design) (1) · [desktop](#desktop) (2) · [docker](#docker) (1) · [finance](#finance) (1) · [fitness](#fitness) (1) · [image](#image) (2) · [learning](#learning) (2) · [mcp](#mcp) (5) · [memory](#memory) (1) · [reverse-engineering](#reverse-engineering) (2) · [rust](#rust) (4) · [video](#video) (3)
+**29 repos** · tags: [3d](#3d) (1) · [agents](#agents) (10) · [angular](#angular) (3) · [animation](#animation) (2) · [awesome-list](#awesome-list) (2) · [browser-automation](#browser-automation) (1) · [ci](#ci) (1) · [claude-plugins](#claude-plugins) (2) · [claude-skills](#claude-skills) (6) · [collaboration](#collaboration) (1) · [database](#database) (1) · [dataset](#dataset) (1) · [design](#design) (1) · [desktop](#desktop) (1) · [docker](#docker) (1) · [finance](#finance) (1) · [fitness](#fitness) (1) · [image](#image) (2) · [learning](#learning) (2) · [mcp](#mcp) (4) · [memory](#memory) (1) · [reverse-engineering](#reverse-engineering) (2) · [rust](#rust) (4) · [video](#video) (2)
 
 ## Latest
 
@@ -121,7 +121,6 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 
 | Repo | What it is | Why I saved it | ★ | Added |
 |---|---|---|---|---|
-| [bizcuit47/recme-mcp](https://github.com/bizcuit47/recme-mcp) | Screen recorder for Windows that Claude can drive. Built-in MCP server lets an AI start/stop recordings, see screenshots, review frames, cut clips, extract audio and send files over Wi-Fi. Sharp native-resolution capture, region select, built-in editor, LAN sharing. | Windows screen recorder that an agent can start, stop and clip over MCP | 0 | 2026-11-28 |
 | [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) | OpenHuman is the fastest, cheapest, most efficient open-source agent harness. Written in Rust | — | 40.6k | 2026-07-25 |
 
 ## docker
@@ -163,7 +162,6 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 | [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP. | Connects IDA Pro to an LLM over MCP for AI-assisted reverse engineering | 13.6k | 2026-11-28 |
 | [libreearth/gimp-mcp](https://github.com/libreearth/gimp-mcp) | Gimp MCP Server | Another GIMP MCP server I looked at | 126 | 2026-11-28 |
 | [gimp-mcp/gimp-mcp](https://github.com/gimp-mcp/gimp-mcp) | GIMP MCP server | GIMP MCP server so an agent can do real photo edits in GIMP | 317 | 2026-11-28 |
-| [bizcuit47/recme-mcp](https://github.com/bizcuit47/recme-mcp) | Screen recorder for Windows that Claude can drive. Built-in MCP server lets an AI start/stop recordings, see screenshots, review frames, cut clips, extract audio and send files over Wi-Fi. Sharp native-resolution capture, region select, built-in editor, LAN sharing. | Windows screen recorder that an agent can start, stop and clip over MCP | 0 | 2026-11-28 |
 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation. | Community MCP for driving Blender 3D from an LLM | 36.1k | 2026-11-28 |
 
 ## memory
@@ -194,7 +192,6 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 |---|---|---|---|---|
 | [raficharm/generative-manim](https://github.com/raficharm/generative-manim) | 🎨 GPT for video generation ⚡️ | Prompt-to-video generation for Manim-style explainer clips | 0 | 2026-11-28 |
 | [jub0t/Concat](https://github.com/jub0t/Concat) | The open-source CapCut alternative. | Open-source alternative to CapCut, written in Rust | 22.5k | 2026-11-28 |
-| [bizcuit47/recme-mcp](https://github.com/bizcuit47/recme-mcp) | Screen recorder for Windows that Claude can drive. Built-in MCP server lets an AI start/stop recordings, see screenshots, review frames, cut clips, extract audio and send files over Wi-Fi. Sharp native-resolution capture, region select, built-in editor, LAN sharing. | Windows screen recorder that an agent can start, stop and clip over MCP | 0 | 2026-11-28 |
 
 ## Adding one
 
