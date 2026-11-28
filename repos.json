@@ -144,6 +144,22 @@
     "added": "2026-11-28"
   },
   {
+    "repo": "morluto/rea",
+    "url": "https://github.com/morluto/rea",
+    "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+    "language": "TypeScript",
+    "license": "MIT",
+    "stars": 481365,
+    "private": false,
+    "archived": false,
+    "why": "Agent-driven reverse engineering, from app behaviour down to native binaries",
+    "tags": [
+      "agents",
+      "reverse-engineering"
+    ],
+    "added": "2026-11-28"
+  },
+  {
     "repo": "LukeMathWalker/cargo-chef",
     "url": "https://github.com/LukeMathWalker/cargo-chef",
     "description": "A cargo-subcommand to speed up Rust Docker builds using Docker layer caching.",
