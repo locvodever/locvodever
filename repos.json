@@ -16,22 +16,6 @@
     "added": "2026-11-28"
   },
   {
-    "repo": "wilwaldon/Claude-Code-Video-Toolkit",
-    "url": "https://github.com/wilwaldon/Claude-Code-Video-Toolkit",
-    "description": "Skills, MCP servers, and tools for producing video with Claude Code. Covers programmatic video (Remotion, Manim), screen recording, YouTube clipping, and FFmpeg post-processing.",
-    "language": "",
-    "license": "none",
-    "stars": 130,
-    "private": false,
-    "archived": false,
-    "why": "One map of the skills and MCP servers for making video with Claude Code",
-    "tags": [
-      "claude-skills",
-      "video"
-    ],
-    "added": "2026-11-28"
-  },
-  {
     "repo": "wanick/screen-recorder-mcp",
     "url": "https://github.com/wanick/screen-recorder-mcp",
     "description": "MCP server that lets AI assistants record a single app window, a cropped part of it, or a monitor to MP4. Windows + macOS. Apps in front are not recorded.",

@@ -3,14 +3,13 @@
 Repos worth remembering, collected day by day: what each one is, and why I saved it.
 Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't edit this file by hand.
 
-**34 repos** · tags: [3d](#3d) (1) · [agents](#agents) (10) · [angular](#angular) (3) · [animation](#animation) (2) · [awesome-list](#awesome-list) (2) · [browser-automation](#browser-automation) (1) · [ci](#ci) (1) · [claude-plugins](#claude-plugins) (2) · [claude-skills](#claude-skills) (7) · [collaboration](#collaboration) (1) · [database](#database) (1) · [dataset](#dataset) (1) · [design](#design) (1) · [desktop](#desktop) (2) · [docker](#docker) (1) · [finance](#finance) (1) · [fitness](#fitness) (1) · [image](#image) (2) · [learning](#learning) (2) · [mcp](#mcp) (8) · [memory](#memory) (1) · [reverse-engineering](#reverse-engineering) (2) · [rust](#rust) (4) · [video](#video) (7)
+**33 repos** · tags: [3d](#3d) (1) · [agents](#agents) (10) · [angular](#angular) (3) · [animation](#animation) (2) · [awesome-list](#awesome-list) (2) · [browser-automation](#browser-automation) (1) · [ci](#ci) (1) · [claude-plugins](#claude-plugins) (2) · [claude-skills](#claude-skills) (6) · [collaboration](#collaboration) (1) · [database](#database) (1) · [dataset](#dataset) (1) · [design](#design) (1) · [desktop](#desktop) (2) · [docker](#docker) (1) · [finance](#finance) (1) · [fitness](#fitness) (1) · [image](#image) (2) · [learning](#learning) (2) · [mcp](#mcp) (8) · [memory](#memory) (1) · [reverse-engineering](#reverse-engineering) (2) · [rust](#rust) (4) · [video](#video) (6)
 
 ## Latest
 
 | Repo | What it is | Why I saved it | ★ | Added |
 |---|---|---|---|---|
 | [yuhonas/free-exercise-db](https://github.com/yuhonas/free-exercise-db) | Open Public Domain Exercise Dataset in JSON format, over 800 exercises with a browsable public searchable frontend | 800+ public-domain exercises as JSON; ready seed data for a fitness app | 2.2k | 2026-11-28 |
-| [wilwaldon/Claude-Code-Video-Toolkit](https://github.com/wilwaldon/Claude-Code-Video-Toolkit) | Skills, MCP servers, and tools for producing video with Claude Code. Covers programmatic video (Remotion, Manim), screen recording, YouTube clipping, and FFmpeg post-processing. | One map of the skills and MCP servers for making video with Claude Code | 130 | 2026-11-28 |
 | [wanick/screen-recorder-mcp](https://github.com/wanick/screen-recorder-mcp) | MCP server that lets AI assistants record a single app window, a cropped part of it, or a monitor to MP4. Windows + macOS. Apps in front are not recorded. | MCP that records one app window, a region or a monitor to MP4 | 0 | 2026-11-28 |
 | [transact-rs/sqlx](https://github.com/transact-rs/sqlx) | 🧰 The Rust SQL Toolkit. An async, pure Rust SQL crate featuring compile-time checked queries without a DSL. Supports PostgreSQL, MySQL, and SQLite. | Async Rust SQL with compile-time checked queries and no DSL | 17.8k | 2026-11-28 |
 | [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks. | Shared memory hub for agents: chat, skills, LLM wiki and code graph in one place | 31.2k | 2026-11-28 |
@@ -19,6 +18,7 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 | [raficharm/generative-manim](https://github.com/raficharm/generative-manim) | 🎨 GPT for video generation ⚡️ | Prompt-to-video generation for Manim-style explainer clips | 0 | 2026-11-28 |
 | [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP. | Connects IDA Pro to an LLM over MCP for AI-assisted reverse engineering | 13.6k | 2026-11-28 |
 | [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything with agents, from app behavior down to native binaries. | Agent-driven reverse engineering, from app behaviour down to native binaries | 481.4k | 2026-11-28 |
+| [LukeMathWalker/cargo-chef](https://github.com/LukeMathWalker/cargo-chef) | A cargo-subcommand to speed up Rust Docker builds using Docker layer caching. | Caches Rust dependencies in a Docker layer so rebuilds stay fast | 2.8k | 2026-11-28 |
 
 ## 3d
 
@@ -86,7 +86,6 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 
 | Repo | What it is | Why I saved it | ★ | Added |
 |---|---|---|---|---|
-| [wilwaldon/Claude-Code-Video-Toolkit](https://github.com/wilwaldon/Claude-Code-Video-Toolkit) | Skills, MCP servers, and tools for producing video with Claude Code. Covers programmatic video (Remotion, Manim), screen recording, YouTube clipping, and FFmpeg post-processing. | One map of the skills and MCP servers for making video with Claude Code | 130 | 2026-11-28 |
 | [backnotprop/pstack](https://github.com/backnotprop/pstack) | Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering | Skills and principles for rigorous AI-assisted engineering; worth mining for my own skills | 5.3k | 2026-11-28 |
 | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage. | Official GSAP skills so an agent writes animation code the right way | 18.7k | 2026-11-18 |
 | [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | Anthropic's own skill examples; my reference before I write a skill | 197.1k | 2026-11-18 |
@@ -196,7 +195,6 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 
 | Repo | What it is | Why I saved it | ★ | Added |
 |---|---|---|---|---|
-| [wilwaldon/Claude-Code-Video-Toolkit](https://github.com/wilwaldon/Claude-Code-Video-Toolkit) | Skills, MCP servers, and tools for producing video with Claude Code. Covers programmatic video (Remotion, Manim), screen recording, YouTube clipping, and FFmpeg post-processing. | One map of the skills and MCP servers for making video with Claude Code | 130 | 2026-11-28 |
 | [wanick/screen-recorder-mcp](https://github.com/wanick/screen-recorder-mcp) | MCP server that lets AI assistants record a single app window, a cropped part of it, or a monitor to MP4. Windows + macOS. Apps in front are not recorded. | MCP that records one app window, a region or a monitor to MP4 | 0 | 2026-11-28 |
 | [Takinggg/watch-mcp](https://github.com/Takinggg/watch-mcp) | Let Claude, Codex and Cursor watch your videos and screen recordings. MCP server with timestamped storyboards, zoom and a local Whisper transcript, plus WatchRecorder, a macOS app: press ⌥⇧R, show the bug while you talk, your AI gets it. | Lets an agent watch a video or screen recording, with timestamps and a local transcript | 30 | 2026-11-28 |
 | [sasyevadam01/videolearn](https://github.com/sasyevadam01/videolearn) | Open-source MCP connector for Claude: give Claude ears for your screen recordings. Synchronized speech transcript + frames + mouse-pointer position. Local and fast. | MCP that gives Claude a screen recording's speech, frames and pointer position | 2 | 2026-11-28 |
