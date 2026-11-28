@@ -3,7 +3,7 @@
 Repos worth remembering, collected day by day: what each one is, and why I saved it.
 Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't edit this file by hand.
 
-**32 repos** · tags: [3d](#3d) (1) · [agents](#agents) (9) · [angular](#angular) (3) · [animation](#animation) (2) · [awesome-list](#awesome-list) (2) · [browser-automation](#browser-automation) (1) · [ci](#ci) (1) · [claude-plugins](#claude-plugins) (2) · [claude-skills](#claude-skills) (7) · [collaboration](#collaboration) (1) · [database](#database) (1) · [dataset](#dataset) (1) · [design](#design) (1) · [desktop](#desktop) (2) · [docker](#docker) (1) · [finance](#finance) (1) · [fitness](#fitness) (1) · [image](#image) (2) · [learning](#learning) (2) · [mcp](#mcp) (7) · [memory](#memory) (1) · [rust](#rust) (4) · [video](#video) (7)
+**33 repos** · tags: [3d](#3d) (1) · [agents](#agents) (9) · [angular](#angular) (3) · [animation](#animation) (2) · [awesome-list](#awesome-list) (2) · [browser-automation](#browser-automation) (1) · [ci](#ci) (1) · [claude-plugins](#claude-plugins) (2) · [claude-skills](#claude-skills) (7) · [collaboration](#collaboration) (1) · [database](#database) (1) · [dataset](#dataset) (1) · [design](#design) (1) · [desktop](#desktop) (2) · [docker](#docker) (1) · [finance](#finance) (1) · [fitness](#fitness) (1) · [image](#image) (2) · [learning](#learning) (2) · [mcp](#mcp) (8) · [memory](#memory) (1) · [reverse-engineering](#reverse-engineering) (1) · [rust](#rust) (4) · [video](#video) (7)
 
 ## Latest
 
@@ -17,8 +17,8 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 | [Takinggg/watch-mcp](https://github.com/Takinggg/watch-mcp) | Let Claude, Codex and Cursor watch your videos and screen recordings. MCP server with timestamped storyboards, zoom and a local Whisper transcript, plus WatchRecorder, a macOS app: press ⌥⇧R, show the bug while you talk, your AI gets it. | Lets an agent watch a video or screen recording, with timestamps and a local transcript | 30 | 2026-11-28 |
 | [sasyevadam01/videolearn](https://github.com/sasyevadam01/videolearn) | Open-source MCP connector for Claude: give Claude ears for your screen recordings. Synchronized speech transcript + frames + mouse-pointer position. Local and fast. | MCP that gives Claude a screen recording's speech, frames and pointer position | 2 | 2026-11-28 |
 | [raficharm/generative-manim](https://github.com/raficharm/generative-manim) | 🎨 GPT for video generation ⚡️ | Prompt-to-video generation for Manim-style explainer clips | 0 | 2026-11-28 |
+| [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP. | Connects IDA Pro to an LLM over MCP for AI-assisted reverse engineering | 13.6k | 2026-11-28 |
 | [LukeMathWalker/cargo-chef](https://github.com/LukeMathWalker/cargo-chef) | A cargo-subcommand to speed up Rust Docker builds using Docker layer caching. | Caches Rust dependencies in a Docker layer so rebuilds stay fast | 2.8k | 2026-11-28 |
-| [libreearth/gimp-mcp](https://github.com/libreearth/gimp-mcp) | Gimp MCP Server | Another GIMP MCP server I looked at | 126 | 2026-11-28 |
 
 ## 3d
 
@@ -163,6 +163,7 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 | [wanick/screen-recorder-mcp](https://github.com/wanick/screen-recorder-mcp) | MCP server that lets AI assistants record a single app window, a cropped part of it, or a monitor to MP4. Windows + macOS. Apps in front are not recorded. | MCP that records one app window, a region or a monitor to MP4 | 0 | 2026-11-28 |
 | [Takinggg/watch-mcp](https://github.com/Takinggg/watch-mcp) | Let Claude, Codex and Cursor watch your videos and screen recordings. MCP server with timestamped storyboards, zoom and a local Whisper transcript, plus WatchRecorder, a macOS app: press ⌥⇧R, show the bug while you talk, your AI gets it. | Lets an agent watch a video or screen recording, with timestamps and a local transcript | 30 | 2026-11-28 |
 | [sasyevadam01/videolearn](https://github.com/sasyevadam01/videolearn) | Open-source MCP connector for Claude: give Claude ears for your screen recordings. Synchronized speech transcript + frames + mouse-pointer position. Local and fast. | MCP that gives Claude a screen recording's speech, frames and pointer position | 2 | 2026-11-28 |
+| [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP. | Connects IDA Pro to an LLM over MCP for AI-assisted reverse engineering | 13.6k | 2026-11-28 |
 | [libreearth/gimp-mcp](https://github.com/libreearth/gimp-mcp) | Gimp MCP Server | Another GIMP MCP server I looked at | 126 | 2026-11-28 |
 | [gimp-mcp/gimp-mcp](https://github.com/gimp-mcp/gimp-mcp) | GIMP MCP server | GIMP MCP server so an agent can do real photo edits in GIMP | 317 | 2026-11-28 |
 | [bizcuit47/recme-mcp](https://github.com/bizcuit47/recme-mcp) | Screen recorder for Windows that Claude can drive. Built-in MCP server lets an AI start/stop recordings, see screenshots, review frames, cut clips, extract audio and send files over Wi-Fi. Sharp native-resolution capture, region select, built-in editor, LAN sharing. | Windows screen recorder that an agent can start, stop and clip over MCP | 0 | 2026-11-28 |
@@ -173,6 +174,12 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 | Repo | What it is | Why I saved it | ★ | Added |
 |---|---|---|---|---|
 | [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks. | Shared memory hub for agents: chat, skills, LLM wiki and code graph in one place | 31.2k | 2026-11-28 |
+
+## reverse-engineering
+
+| Repo | What it is | Why I saved it | ★ | Added |
+|---|---|---|---|---|
+| [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP. | Connects IDA Pro to an LLM over MCP for AI-assisted reverse engineering | 13.6k | 2026-11-28 |
 
 ## rust
 
