@@ -96,6 +96,22 @@
     "added": "2026-11-28"
   },
   {
+    "repo": "jub0t/Concat",
+    "url": "https://github.com/jub0t/Concat",
+    "description": "The open-source CapCut alternative.",
+    "language": "Rust",
+    "license": "AGPL-3.0",
+    "stars": 22531,
+    "private": false,
+    "archived": false,
+    "why": "Open-source alternative to CapCut, written in Rust",
+    "tags": [
+      "rust",
+      "video"
+    ],
+    "added": "2026-11-28"
+  },
+  {
     "repo": "bizcuit47/recme-mcp",
     "url": "https://github.com/bizcuit47/recme-mcp",
     "description": "Screen recorder for Windows that Claude can drive. Built-in MCP server lets an AI start/stop recordings, see screenshots, review frames, cut clips, extract audio and send files over Wi-Fi. Sharp native-resolution capture, region select, built-in editor, LAN sharing.",
