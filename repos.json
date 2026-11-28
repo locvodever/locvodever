@@ -48,22 +48,6 @@
     "added": "2026-11-28"
   },
   {
-    "repo": "raficharm/generative-manim",
-    "url": "https://github.com/raficharm/generative-manim",
-    "description": "🎨 GPT for video generation ⚡️",
-    "language": "",
-    "license": "Apache-2.0",
-    "stars": 0,
-    "private": false,
-    "archived": false,
-    "why": "Prompt-to-video generation for Manim-style explainer clips",
-    "tags": [
-      "animation",
-      "video"
-    ],
-    "added": "2026-11-28"
-  },
-  {
     "repo": "mrexodia/ida-pro-mcp",
     "url": "https://github.com/mrexodia/ida-pro-mcp",
     "description": "AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.",

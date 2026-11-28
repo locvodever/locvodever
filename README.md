@@ -22,9 +22,9 @@ Angular developer from Vietnam, 8+ years (v5 → v20). I've shipped for teams in
 - [yuhonas/free-exercise-db](https://github.com/yuhonas/free-exercise-db) - 800+ public-domain exercises as JSON; ready seed data for a fitness app
 - [transact-rs/sqlx](https://github.com/transact-rs/sqlx) - Async Rust SQL with compile-time checked queries and no DSL
 - [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) - Shared memory hub for agents: chat, skills, LLM wiki and code graph in one place
-- [raficharm/generative-manim](https://github.com/raficharm/generative-manim) - Prompt-to-video generation for Manim-style explainer clips
 - [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) - Connects IDA Pro to an LLM over MCP for AI-assisted reverse engineering
+- [morluto/rea](https://github.com/morluto/rea) - Agent-driven reverse engineering, from app behaviour down to native binaries
 
-[All 29 on the radar](RADAR.md)
+[All 28 on the radar](RADAR.md)
 
 <!-- radar:end -->
