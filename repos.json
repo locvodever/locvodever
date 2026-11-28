@@ -16,6 +16,22 @@
     "added": "2026-11-28"
   },
   {
+    "repo": "wilwaldon/Claude-Code-Video-Toolkit",
+    "url": "https://github.com/wilwaldon/Claude-Code-Video-Toolkit",
+    "description": "Skills, MCP servers, and tools for producing video with Claude Code. Covers programmatic video (Remotion, Manim), screen recording, YouTube clipping, and FFmpeg post-processing.",
+    "language": "",
+    "license": "none",
+    "stars": 130,
+    "private": false,
+    "archived": false,
+    "why": "One map of the skills and MCP servers for making video with Claude Code",
+    "tags": [
+      "claude-skills",
+      "video"
+    ],
+    "added": "2026-11-28"
+  },
+  {
     "repo": "TencentCloud/TencentDB-Agent-Memory",
     "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
     "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",

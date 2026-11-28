@@ -3,13 +3,14 @@
 Repos worth remembering, collected day by day: what each one is, and why I saved it.
 Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't edit this file by hand.
 
-**20 repos** · tags: [agents](#agents) (9) · [angular](#angular) (3) · [animation](#animation) (1) · [awesome-list](#awesome-list) (2) · [browser-automation](#browser-automation) (1) · [ci](#ci) (1) · [claude-plugins](#claude-plugins) (2) · [claude-skills](#claude-skills) (6) · [collaboration](#collaboration) (1) · [dataset](#dataset) (1) · [design](#design) (1) · [desktop](#desktop) (1) · [finance](#finance) (1) · [fitness](#fitness) (1) · [learning](#learning) (2) · [memory](#memory) (1) · [rust](#rust) (1)
+**21 repos** · tags: [agents](#agents) (9) · [angular](#angular) (3) · [animation](#animation) (1) · [awesome-list](#awesome-list) (2) · [browser-automation](#browser-automation) (1) · [ci](#ci) (1) · [claude-plugins](#claude-plugins) (2) · [claude-skills](#claude-skills) (7) · [collaboration](#collaboration) (1) · [dataset](#dataset) (1) · [design](#design) (1) · [desktop](#desktop) (1) · [finance](#finance) (1) · [fitness](#fitness) (1) · [learning](#learning) (2) · [memory](#memory) (1) · [rust](#rust) (1) · [video](#video) (1)
 
 ## Latest
 
 | Repo | What it is | Why I saved it | ★ | Added |
 |---|---|---|---|---|
 | [yuhonas/free-exercise-db](https://github.com/yuhonas/free-exercise-db) | Open Public Domain Exercise Dataset in JSON format, over 800 exercises with a browsable public searchable frontend | 800+ public-domain exercises as JSON; ready seed data for a fitness app | 2.2k | 2026-11-28 |
+| [wilwaldon/Claude-Code-Video-Toolkit](https://github.com/wilwaldon/Claude-Code-Video-Toolkit) | Skills, MCP servers, and tools for producing video with Claude Code. Covers programmatic video (Remotion, Manim), screen recording, YouTube clipping, and FFmpeg post-processing. | One map of the skills and MCP servers for making video with Claude Code | 130 | 2026-11-28 |
 | [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks. | Shared memory hub for agents: chat, skills, LLM wiki and code graph in one place | 31.2k | 2026-11-28 |
 | [backnotprop/pstack](https://github.com/backnotprop/pstack) | Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering | Skills and principles for rigorous AI-assisted engineering; worth mining for my own skills | 5.3k | 2026-11-28 |
 | [openng-org/optimus-ui](https://github.com/openng-org/optimus-ui) | 80+ accessible, customizable Angular components under the MIT license. A community-maintained continuation of PrimeNG v21, built to stay open. | MIT continuation of PrimeNG v21; my fallback if PrimeNG licensing gets in the way | 809 | 2026-11-19 |
@@ -18,7 +19,6 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage. | Official GSAP skills so an agent writes animation code the right way | 18.7k | 2026-11-18 |
 | [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | Anthropic's own skill examples; my reference before I write a skill | 197.1k | 2026-11-18 |
 | [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) | — | Runs Claude Code inside GitHub Actions for PR reviews and CI jobs | 10.0k | 2026-11-18 |
-| [anthropics/claude-code](https://github.com/anthropics/claude-code) | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. | The coding agent I work in every day | 156.1k | 2026-11-18 |
 
 ## agents
 
@@ -78,6 +78,7 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 
 | Repo | What it is | Why I saved it | ★ | Added |
 |---|---|---|---|---|
+| [wilwaldon/Claude-Code-Video-Toolkit](https://github.com/wilwaldon/Claude-Code-Video-Toolkit) | Skills, MCP servers, and tools for producing video with Claude Code. Covers programmatic video (Remotion, Manim), screen recording, YouTube clipping, and FFmpeg post-processing. | One map of the skills and MCP servers for making video with Claude Code | 130 | 2026-11-28 |
 | [backnotprop/pstack](https://github.com/backnotprop/pstack) | Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering | Skills and principles for rigorous AI-assisted engineering; worth mining for my own skills | 5.3k | 2026-11-28 |
 | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage. | Official GSAP skills so an agent writes animation code the right way | 18.7k | 2026-11-18 |
 | [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | Anthropic's own skill examples; my reference before I write a skill | 197.1k | 2026-11-18 |
@@ -139,6 +140,12 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 | Repo | What it is | Why I saved it | ★ | Added |
 |---|---|---|---|---|
 | [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) | OpenHuman is the fastest, cheapest, most efficient open-source agent harness. Written in Rust | — | 40.6k | 2026-07-25 |
+
+## video
+
+| Repo | What it is | Why I saved it | ★ | Added |
+|---|---|---|---|---|
+| [wilwaldon/Claude-Code-Video-Toolkit](https://github.com/wilwaldon/Claude-Code-Video-Toolkit) | Skills, MCP servers, and tools for producing video with Claude Code. Covers programmatic video (Remotion, Manim), screen recording, YouTube clipping, and FFmpeg post-processing. | One map of the skills and MCP servers for making video with Claude Code | 130 | 2026-11-28 |
 
 ## Adding one
 
