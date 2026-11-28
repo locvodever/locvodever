@@ -3,7 +3,7 @@
 Repos worth remembering, collected day by day: what each one is, and why I saved it.
 Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't edit this file by hand.
 
-**30 repos** · tags: [3d](#3d) (1) · [agents](#agents) (9) · [angular](#angular) (3) · [animation](#animation) (2) · [awesome-list](#awesome-list) (2) · [browser-automation](#browser-automation) (1) · [ci](#ci) (1) · [claude-plugins](#claude-plugins) (2) · [claude-skills](#claude-skills) (7) · [collaboration](#collaboration) (1) · [dataset](#dataset) (1) · [design](#design) (1) · [desktop](#desktop) (2) · [finance](#finance) (1) · [fitness](#fitness) (1) · [image](#image) (2) · [learning](#learning) (2) · [mcp](#mcp) (7) · [memory](#memory) (1) · [rust](#rust) (2) · [video](#video) (7)
+**31 repos** · tags: [3d](#3d) (1) · [agents](#agents) (9) · [angular](#angular) (3) · [animation](#animation) (2) · [awesome-list](#awesome-list) (2) · [browser-automation](#browser-automation) (1) · [ci](#ci) (1) · [claude-plugins](#claude-plugins) (2) · [claude-skills](#claude-skills) (7) · [collaboration](#collaboration) (1) · [database](#database) (1) · [dataset](#dataset) (1) · [design](#design) (1) · [desktop](#desktop) (2) · [finance](#finance) (1) · [fitness](#fitness) (1) · [image](#image) (2) · [learning](#learning) (2) · [mcp](#mcp) (7) · [memory](#memory) (1) · [rust](#rust) (3) · [video](#video) (7)
 
 ## Latest
 
@@ -12,13 +12,13 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 | [yuhonas/free-exercise-db](https://github.com/yuhonas/free-exercise-db) | Open Public Domain Exercise Dataset in JSON format, over 800 exercises with a browsable public searchable frontend | 800+ public-domain exercises as JSON; ready seed data for a fitness app | 2.2k | 2026-11-28 |
 | [wilwaldon/Claude-Code-Video-Toolkit](https://github.com/wilwaldon/Claude-Code-Video-Toolkit) | Skills, MCP servers, and tools for producing video with Claude Code. Covers programmatic video (Remotion, Manim), screen recording, YouTube clipping, and FFmpeg post-processing. | One map of the skills and MCP servers for making video with Claude Code | 130 | 2026-11-28 |
 | [wanick/screen-recorder-mcp](https://github.com/wanick/screen-recorder-mcp) | MCP server that lets AI assistants record a single app window, a cropped part of it, or a monitor to MP4. Windows + macOS. Apps in front are not recorded. | MCP that records one app window, a region or a monitor to MP4 | 0 | 2026-11-28 |
+| [transact-rs/sqlx](https://github.com/transact-rs/sqlx) | 🧰 The Rust SQL Toolkit. An async, pure Rust SQL crate featuring compile-time checked queries without a DSL. Supports PostgreSQL, MySQL, and SQLite. | Async Rust SQL with compile-time checked queries and no DSL | 17.8k | 2026-11-28 |
 | [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks. | Shared memory hub for agents: chat, skills, LLM wiki and code graph in one place | 31.2k | 2026-11-28 |
 | [Takinggg/watch-mcp](https://github.com/Takinggg/watch-mcp) | Let Claude, Codex and Cursor watch your videos and screen recordings. MCP server with timestamped storyboards, zoom and a local Whisper transcript, plus WatchRecorder, a macOS app: press ⌥⇧R, show the bug while you talk, your AI gets it. | Lets an agent watch a video or screen recording, with timestamps and a local transcript | 30 | 2026-11-28 |
 | [sasyevadam01/videolearn](https://github.com/sasyevadam01/videolearn) | Open-source MCP connector for Claude: give Claude ears for your screen recordings. Synchronized speech transcript + frames + mouse-pointer position. Local and fast. | MCP that gives Claude a screen recording's speech, frames and pointer position | 2 | 2026-11-28 |
 | [raficharm/generative-manim](https://github.com/raficharm/generative-manim) | 🎨 GPT for video generation ⚡️ | Prompt-to-video generation for Manim-style explainer clips | 0 | 2026-11-28 |
 | [libreearth/gimp-mcp](https://github.com/libreearth/gimp-mcp) | Gimp MCP Server | Another GIMP MCP server I looked at | 126 | 2026-11-28 |
 | [jub0t/Concat](https://github.com/jub0t/Concat) | The open-source CapCut alternative. | Open-source alternative to CapCut, written in Rust | 22.5k | 2026-11-28 |
-| [gimp-mcp/gimp-mcp](https://github.com/gimp-mcp/gimp-mcp) | GIMP MCP server | GIMP MCP server so an agent can do real photo edits in GIMP | 317 | 2026-11-28 |
 
 ## 3d
 
@@ -99,6 +99,12 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 |---|---|---|---|---|
 | [multica-ai/multica](https://github.com/multica-ai/multica) | Make humans and AI agents work as one team — open-source and self-hostable. | — | 51.9k | 2026-09-19 |
 
+## database
+
+| Repo | What it is | Why I saved it | ★ | Added |
+|---|---|---|---|---|
+| [transact-rs/sqlx](https://github.com/transact-rs/sqlx) | 🧰 The Rust SQL Toolkit. An async, pure Rust SQL crate featuring compile-time checked queries without a DSL. Supports PostgreSQL, MySQL, and SQLite. | Async Rust SQL with compile-time checked queries and no DSL | 17.8k | 2026-11-28 |
+
 ## dataset
 
 | Repo | What it is | Why I saved it | ★ | Added |
@@ -166,6 +172,7 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 
 | Repo | What it is | Why I saved it | ★ | Added |
 |---|---|---|---|---|
+| [transact-rs/sqlx](https://github.com/transact-rs/sqlx) | 🧰 The Rust SQL Toolkit. An async, pure Rust SQL crate featuring compile-time checked queries without a DSL. Supports PostgreSQL, MySQL, and SQLite. | Async Rust SQL with compile-time checked queries and no DSL | 17.8k | 2026-11-28 |
 | [jub0t/Concat](https://github.com/jub0t/Concat) | The open-source CapCut alternative. | Open-source alternative to CapCut, written in Rust | 22.5k | 2026-11-28 |
 | [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) | OpenHuman is the fastest, cheapest, most efficient open-source agent harness. Written in Rust | — | 40.6k | 2026-07-25 |
 

@@ -48,6 +48,22 @@
     "added": "2026-11-28"
   },
   {
+    "repo": "transact-rs/sqlx",
+    "url": "https://github.com/transact-rs/sqlx",
+    "description": "🧰 The Rust SQL Toolkit. An async, pure Rust SQL crate featuring compile-time checked queries without a DSL. Supports PostgreSQL, MySQL, and SQLite.",
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "stars": 17769,
+    "private": false,
+    "archived": false,
+    "why": "Async Rust SQL with compile-time checked queries and no DSL",
+    "tags": [
+      "database",
+      "rust"
+    ],
+    "added": "2026-11-28"
+  },
+  {
     "repo": "TencentCloud/TencentDB-Agent-Memory",
     "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
     "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
