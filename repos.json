@@ -1,5 +1,21 @@
 [
   {
+    "repo": "TencentCloud/TencentDB-Agent-Memory",
+    "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+    "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 31236,
+    "private": false,
+    "archived": false,
+    "why": "Shared memory hub for agents: chat, skills, LLM wiki and code graph in one place",
+    "tags": [
+      "agents",
+      "memory"
+    ],
+    "added": "2026-11-28"
+  },
+  {
     "repo": "backnotprop/pstack",
     "url": "https://github.com/backnotprop/pstack",
     "description": "Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering",
