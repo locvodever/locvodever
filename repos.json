@@ -32,6 +32,22 @@
     "added": "2026-11-28"
   },
   {
+    "repo": "wanick/screen-recorder-mcp",
+    "url": "https://github.com/wanick/screen-recorder-mcp",
+    "description": "MCP server that lets AI assistants record a single app window, a cropped part of it, or a monitor to MP4. Windows + macOS. Apps in front are not recorded.",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "private": false,
+    "archived": false,
+    "why": "MCP that records one app window, a region or a monitor to MP4",
+    "tags": [
+      "mcp",
+      "video"
+    ],
+    "added": "2026-11-28"
+  },
+  {
     "repo": "TencentCloud/TencentDB-Agent-Memory",
     "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
     "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
