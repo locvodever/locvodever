@@ -3,7 +3,7 @@
 Repos worth remembering, collected day by day: what each one is, and why I saved it.
 Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't edit this file by hand.
 
-**27 repos** · tags: [3d](#3d) (1) · [agents](#agents) (10) · [angular](#angular) (3) · [animation](#animation) (1) · [awesome-list](#awesome-list) (2) · [browser-automation](#browser-automation) (1) · [ci](#ci) (1) · [claude-plugins](#claude-plugins) (2) · [claude-skills](#claude-skills) (6) · [collaboration](#collaboration) (1) · [database](#database) (1) · [dataset](#dataset) (1) · [design](#design) (1) · [desktop](#desktop) (1) · [docker](#docker) (1) · [finance](#finance) (1) · [fitness](#fitness) (1) · [image](#image) (1) · [learning](#learning) (2) · [mcp](#mcp) (3) · [memory](#memory) (1) · [reverse-engineering](#reverse-engineering) (2) · [rust](#rust) (4) · [video](#video) (1)
+**26 repos** · tags: [3d](#3d) (1) · [agents](#agents) (10) · [angular](#angular) (3) · [animation](#animation) (1) · [awesome-list](#awesome-list) (2) · [browser-automation](#browser-automation) (1) · [ci](#ci) (1) · [claude-plugins](#claude-plugins) (2) · [claude-skills](#claude-skills) (6) · [collaboration](#collaboration) (1) · [database](#database) (1) · [dataset](#dataset) (1) · [design](#design) (1) · [desktop](#desktop) (1) · [docker](#docker) (1) · [finance](#finance) (1) · [fitness](#fitness) (1) · [learning](#learning) (2) · [mcp](#mcp) (2) · [memory](#memory) (1) · [reverse-engineering](#reverse-engineering) (2) · [rust](#rust) (4) · [video](#video) (1)
 
 ## Latest
 
@@ -15,10 +15,10 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 | [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP. | Connects IDA Pro to an LLM over MCP for AI-assisted reverse engineering | 13.6k | 2026-11-28 |
 | [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything with agents, from app behavior down to native binaries. | Agent-driven reverse engineering, from app behaviour down to native binaries | 481.4k | 2026-11-28 |
 | [LukeMathWalker/cargo-chef](https://github.com/LukeMathWalker/cargo-chef) | A cargo-subcommand to speed up Rust Docker builds using Docker layer caching. | Caches Rust dependencies in a Docker layer so rebuilds stay fast | 2.8k | 2026-11-28 |
-| [libreearth/gimp-mcp](https://github.com/libreearth/gimp-mcp) | Gimp MCP Server | Another GIMP MCP server I looked at | 126 | 2026-11-28 |
 | [jub0t/Concat](https://github.com/jub0t/Concat) | The open-source CapCut alternative. | Open-source alternative to CapCut, written in Rust | 22.5k | 2026-11-28 |
 | [backnotprop/pstack](https://github.com/backnotprop/pstack) | Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering | Skills and principles for rigorous AI-assisted engineering; worth mining for my own skills | 5.3k | 2026-11-28 |
 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation. | Community MCP for driving Blender 3D from an LLM | 36.1k | 2026-11-28 |
+| [openng-org/optimus-ui](https://github.com/openng-org/optimus-ui) | 80+ accessible, customizable Angular components under the MIT license. A community-maintained continuation of PrimeNG v21, built to stay open. | MIT continuation of PrimeNG v21; my fallback if PrimeNG licensing gets in the way | 809 | 2026-11-19 |
 
 ## 3d
 
@@ -140,12 +140,6 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 |---|---|---|---|---|
 | [yuhonas/free-exercise-db](https://github.com/yuhonas/free-exercise-db) | Open Public Domain Exercise Dataset in JSON format, over 800 exercises with a browsable public searchable frontend | 800+ public-domain exercises as JSON; ready seed data for a fitness app | 2.2k | 2026-11-28 |
 
-## image
-
-| Repo | What it is | Why I saved it | ★ | Added |
-|---|---|---|---|---|
-| [libreearth/gimp-mcp](https://github.com/libreearth/gimp-mcp) | Gimp MCP Server | Another GIMP MCP server I looked at | 126 | 2026-11-28 |
-
 ## learning
 
 | Repo | What it is | Why I saved it | ★ | Added |
@@ -158,7 +152,6 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 | Repo | What it is | Why I saved it | ★ | Added |
 |---|---|---|---|---|
 | [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP. | Connects IDA Pro to an LLM over MCP for AI-assisted reverse engineering | 13.6k | 2026-11-28 |
-| [libreearth/gimp-mcp](https://github.com/libreearth/gimp-mcp) | Gimp MCP Server | Another GIMP MCP server I looked at | 126 | 2026-11-28 |
 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation. | Community MCP for driving Blender 3D from an LLM | 36.1k | 2026-11-28 |
 
 ## memory

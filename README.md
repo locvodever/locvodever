@@ -25,6 +25,6 @@ Angular developer from Vietnam, 8+ years (v5 → v20). I've shipped for teams in
 - [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) - Connects IDA Pro to an LLM over MCP for AI-assisted reverse engineering
 - [morluto/rea](https://github.com/morluto/rea) - Agent-driven reverse engineering, from app behaviour down to native binaries
 
-[All 27 on the radar](RADAR.md)
+[All 26 on the radar](RADAR.md)
 
 <!-- radar:end -->
