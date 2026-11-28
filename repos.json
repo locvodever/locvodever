@@ -128,6 +128,22 @@
     "added": "2026-11-28"
   },
   {
+    "repo": "gimp-mcp/gimp-mcp",
+    "url": "https://github.com/gimp-mcp/gimp-mcp",
+    "description": "GIMP MCP server",
+    "language": "Python",
+    "license": "GPL-3.0",
+    "stars": 317,
+    "private": false,
+    "archived": false,
+    "why": "GIMP MCP server so an agent can do real photo edits in GIMP",
+    "tags": [
+      "image",
+      "mcp"
+    ],
+    "added": "2026-11-28"
+  },
+  {
     "repo": "bizcuit47/recme-mcp",
     "url": "https://github.com/bizcuit47/recme-mcp",
     "description": "Screen recorder for Windows that Claude can drive. Built-in MCP server lets an AI start/stop recordings, see screenshots, review frames, cut clips, extract audio and send files over Wi-Fi. Sharp native-resolution capture, region select, built-in editor, LAN sharing.",
