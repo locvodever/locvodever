@@ -96,6 +96,23 @@
     "added": "2026-11-28"
   },
   {
+    "repo": "bizcuit47/recme-mcp",
+    "url": "https://github.com/bizcuit47/recme-mcp",
+    "description": "Screen recorder for Windows that Claude can drive. Built-in MCP server lets an AI start/stop recordings, see screenshots, review frames, cut clips, extract audio and send files over Wi-Fi. Sharp native-resolution capture, region select, built-in editor, LAN sharing.",
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "private": false,
+    "archived": false,
+    "why": "Windows screen recorder that an agent can start, stop and clip over MCP",
+    "tags": [
+      "desktop",
+      "mcp",
+      "video"
+    ],
+    "added": "2026-11-28"
+  },
+  {
     "repo": "backnotprop/pstack",
     "url": "https://github.com/backnotprop/pstack",
     "description": "Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering",
