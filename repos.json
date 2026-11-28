@@ -64,22 +64,6 @@
     "added": "2026-11-28"
   },
   {
-    "repo": "sasyevadam01/videolearn",
-    "url": "https://github.com/sasyevadam01/videolearn",
-    "description": "Open-source MCP connector for Claude: give Claude ears for your screen recordings. Synchronized speech transcript + frames + mouse-pointer position. Local and fast.",
-    "language": "Python",
-    "license": "MIT",
-    "stars": 2,
-    "private": false,
-    "archived": false,
-    "why": "MCP that gives Claude a screen recording's speech, frames and pointer position",
-    "tags": [
-      "mcp",
-      "video"
-    ],
-    "added": "2026-11-28"
-  },
-  {
     "repo": "raficharm/generative-manim",
     "url": "https://github.com/raficharm/generative-manim",
     "description": "🎨 GPT for video generation ⚡️",
