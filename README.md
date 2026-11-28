@@ -25,6 +25,6 @@ Angular developer from Vietnam, 8+ years (v5 → v20). I've shipped for teams in
 - [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) - Shared memory hub for agents: chat, skills, LLM wiki and code graph in one place
 - [Takinggg/watch-mcp](https://github.com/Takinggg/watch-mcp) - Lets an agent watch a video or screen recording, with timestamps and a local transcript
 
-[All 27 on the radar](RADAR.md)
+[All 28 on the radar](RADAR.md)
 
 <!-- radar:end -->

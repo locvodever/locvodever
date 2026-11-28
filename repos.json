@@ -161,6 +161,22 @@
     "added": "2026-11-28"
   },
   {
+    "repo": "ahujasid/mcp-for-blender",
+    "url": "https://github.com/ahujasid/mcp-for-blender",
+    "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 36067,
+    "private": false,
+    "archived": false,
+    "why": "Community MCP for driving Blender 3D from an LLM",
+    "tags": [
+      "3d",
+      "mcp"
+    ],
+    "added": "2026-11-28"
+  },
+  {
     "repo": "openng-org/optimus-ui",
     "url": "https://github.com/openng-org/optimus-ui",
     "description": "80+ accessible, customizable Angular components under the MIT license. A community-maintained continuation of PrimeNG v21, built to stay open.",

@@ -3,7 +3,7 @@
 Repos worth remembering, collected day by day: what each one is, and why I saved it.
 Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't edit this file by hand.
 
-**27 repos** · tags: [agents](#agents) (9) · [angular](#angular) (3) · [animation](#animation) (2) · [awesome-list](#awesome-list) (2) · [browser-automation](#browser-automation) (1) · [ci](#ci) (1) · [claude-plugins](#claude-plugins) (2) · [claude-skills](#claude-skills) (7) · [collaboration](#collaboration) (1) · [dataset](#dataset) (1) · [design](#design) (1) · [desktop](#desktop) (2) · [finance](#finance) (1) · [fitness](#fitness) (1) · [learning](#learning) (2) · [mcp](#mcp) (4) · [memory](#memory) (1) · [rust](#rust) (2) · [video](#video) (7)
+**28 repos** · tags: [3d](#3d) (1) · [agents](#agents) (9) · [angular](#angular) (3) · [animation](#animation) (2) · [awesome-list](#awesome-list) (2) · [browser-automation](#browser-automation) (1) · [ci](#ci) (1) · [claude-plugins](#claude-plugins) (2) · [claude-skills](#claude-skills) (7) · [collaboration](#collaboration) (1) · [dataset](#dataset) (1) · [design](#design) (1) · [desktop](#desktop) (2) · [finance](#finance) (1) · [fitness](#fitness) (1) · [learning](#learning) (2) · [mcp](#mcp) (5) · [memory](#memory) (1) · [rust](#rust) (2) · [video](#video) (7)
 
 ## Latest
 
@@ -19,6 +19,12 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 | [jub0t/Concat](https://github.com/jub0t/Concat) | The open-source CapCut alternative. | Open-source alternative to CapCut, written in Rust | 22.5k | 2026-11-28 |
 | [bizcuit47/recme-mcp](https://github.com/bizcuit47/recme-mcp) | Screen recorder for Windows that Claude can drive. Built-in MCP server lets an AI start/stop recordings, see screenshots, review frames, cut clips, extract audio and send files over Wi-Fi. Sharp native-resolution capture, region select, built-in editor, LAN sharing. | Windows screen recorder that an agent can start, stop and clip over MCP | 0 | 2026-11-28 |
 | [backnotprop/pstack](https://github.com/backnotprop/pstack) | Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering | Skills and principles for rigorous AI-assisted engineering; worth mining for my own skills | 5.3k | 2026-11-28 |
+
+## 3d
+
+| Repo | What it is | Why I saved it | ★ | Added |
+|---|---|---|---|---|
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation. | Community MCP for driving Blender 3D from an LLM | 36.1k | 2026-11-28 |
 
 ## agents
 
@@ -139,6 +145,7 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 | [Takinggg/watch-mcp](https://github.com/Takinggg/watch-mcp) | Let Claude, Codex and Cursor watch your videos and screen recordings. MCP server with timestamped storyboards, zoom and a local Whisper transcript, plus WatchRecorder, a macOS app: press ⌥⇧R, show the bug while you talk, your AI gets it. | Lets an agent watch a video or screen recording, with timestamps and a local transcript | 30 | 2026-11-28 |
 | [sasyevadam01/videolearn](https://github.com/sasyevadam01/videolearn) | Open-source MCP connector for Claude: give Claude ears for your screen recordings. Synchronized speech transcript + frames + mouse-pointer position. Local and fast. | MCP that gives Claude a screen recording's speech, frames and pointer position | 2 | 2026-11-28 |
 | [bizcuit47/recme-mcp](https://github.com/bizcuit47/recme-mcp) | Screen recorder for Windows that Claude can drive. Built-in MCP server lets an AI start/stop recordings, see screenshots, review frames, cut clips, extract audio and send files over Wi-Fi. Sharp native-resolution capture, region select, built-in editor, LAN sharing. | Windows screen recorder that an agent can start, stop and clip over MCP | 0 | 2026-11-28 |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation. | Community MCP for driving Blender 3D from an LLM | 36.1k | 2026-11-28 |
 
 ## memory
 
