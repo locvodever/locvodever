@@ -16,22 +16,6 @@
     "added": "2026-11-28"
   },
   {
-    "repo": "wanick/screen-recorder-mcp",
-    "url": "https://github.com/wanick/screen-recorder-mcp",
-    "description": "MCP server that lets AI assistants record a single app window, a cropped part of it, or a monitor to MP4. Windows + macOS. Apps in front are not recorded.",
-    "language": "Python",
-    "license": "MIT",
-    "stars": 0,
-    "private": false,
-    "archived": false,
-    "why": "MCP that records one app window, a region or a monitor to MP4",
-    "tags": [
-      "mcp",
-      "video"
-    ],
-    "added": "2026-11-28"
-  },
-  {
     "repo": "transact-rs/sqlx",
     "url": "https://github.com/transact-rs/sqlx",
     "description": "🧰 The Rust SQL Toolkit. An async, pure Rust SQL crate featuring compile-time checked queries without a DSL. Supports PostgreSQL, MySQL, and SQLite.",
