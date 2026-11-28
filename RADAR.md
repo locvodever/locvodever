@@ -3,12 +3,13 @@
 Repos worth remembering, collected day by day: what each one is, and why I saved it.
 Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't edit this file by hand.
 
-**17 repos** · tags: [agents](#agents) (7) · [angular](#angular) (3) · [animation](#animation) (1) · [awesome-list](#awesome-list) (2) · [browser-automation](#browser-automation) (1) · [ci](#ci) (1) · [claude-plugins](#claude-plugins) (2) · [claude-skills](#claude-skills) (5) · [collaboration](#collaboration) (1) · [design](#design) (1) · [desktop](#desktop) (1) · [finance](#finance) (1) · [learning](#learning) (2) · [rust](#rust) (1)
+**18 repos** · tags: [agents](#agents) (8) · [angular](#angular) (3) · [animation](#animation) (1) · [awesome-list](#awesome-list) (2) · [browser-automation](#browser-automation) (1) · [ci](#ci) (1) · [claude-plugins](#claude-plugins) (2) · [claude-skills](#claude-skills) (6) · [collaboration](#collaboration) (1) · [design](#design) (1) · [desktop](#desktop) (1) · [finance](#finance) (1) · [learning](#learning) (2) · [rust](#rust) (1)
 
 ## Latest
 
 | Repo | What it is | Why I saved it | ★ | Added |
 |---|---|---|---|---|
+| [backnotprop/pstack](https://github.com/backnotprop/pstack) | Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering | Skills and principles for rigorous AI-assisted engineering; worth mining for my own skills | 5.3k | 2026-11-28 |
 | [openng-org/optimus-ui](https://github.com/openng-org/optimus-ui) | 80+ accessible, customizable Angular components under the MIT license. A community-maintained continuation of PrimeNG v21, built to stay open. | MIT continuation of PrimeNG v21; my fallback if PrimeNG licensing gets in the way | 809 | 2026-11-19 |
 | [openng-org/icons](https://github.com/openng-org/icons) | — | Icon set from the openng-org team behind optimus-ui | 1 | 2026-11-19 |
 | [O2sa/primeng](https://github.com/O2sa/primeng) | The Most Complete Angular UI Component Library | A PrimeNG fork I came across while weighing alternatives | 0 | 2026-11-19 |
@@ -18,12 +19,12 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. | The coding agent I work in every day | 156.1k | 2026-11-18 |
 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 18 Lessons to Get Started Building AI Agents | — | 76.4k | 2026-09-26 |
 | [multica-ai/multica](https://github.com/multica-ai/multica) | Make humans and AI agents work as one team — open-source and self-hostable. | — | 51.9k | 2026-09-19 |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents directory. | — | 275.6k | 2026-07-30 |
 
 ## agents
 
 | Repo | What it is | Why I saved it | ★ | Added |
 |---|---|---|---|---|
+| [backnotprop/pstack](https://github.com/backnotprop/pstack) | Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering | Skills and principles for rigorous AI-assisted engineering; worth mining for my own skills | 5.3k | 2026-11-28 |
 | [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) | — | Runs Claude Code inside GitHub Actions for PR reviews and CI jobs | 10.0k | 2026-11-18 |
 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. | The coding agent I work in every day | 156.1k | 2026-11-18 |
 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 18 Lessons to Get Started Building AI Agents | — | 76.4k | 2026-09-26 |
@@ -76,6 +77,7 @@ Generated from [`repos.json`](repos.json) by [`radar.py`](radar.py), so don't ed
 
 | Repo | What it is | Why I saved it | ★ | Added |
 |---|---|---|---|---|
+| [backnotprop/pstack](https://github.com/backnotprop/pstack) | Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering | Skills and principles for rigorous AI-assisted engineering; worth mining for my own skills | 5.3k | 2026-11-28 |
 | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage. | Official GSAP skills so an agent writes animation code the right way | 18.7k | 2026-11-18 |
 | [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | Anthropic's own skill examples; my reference before I write a skill | 197.1k | 2026-11-18 |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents directory. | — | 275.6k | 2026-07-30 |
