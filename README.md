@@ -22,9 +22,9 @@ Angular developer from Vietnam, 8+ years (v5 → v20). I've shipped for teams in
 - [yuhonas/free-exercise-db](https://github.com/yuhonas/free-exercise-db) - 800+ public-domain exercises as JSON; ready seed data for a fitness app
 - [wilwaldon/Claude-Code-Video-Toolkit](https://github.com/wilwaldon/Claude-Code-Video-Toolkit) - One map of the skills and MCP servers for making video with Claude Code
 - [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) - Shared memory hub for agents: chat, skills, LLM wiki and code graph in one place
+- [Takinggg/watch-mcp](https://github.com/Takinggg/watch-mcp) - Lets an agent watch a video or screen recording, with timestamps and a local transcript
 - [backnotprop/pstack](https://github.com/backnotprop/pstack) - Skills and principles for rigorous AI-assisted engineering; worth mining for my own skills
-- [openng-org/optimus-ui](https://github.com/openng-org/optimus-ui) - MIT continuation of PrimeNG v21; my fallback if PrimeNG licensing gets in the way
 
-[All 21 on the radar](RADAR.md)
+[All 22 on the radar](RADAR.md)
 
 <!-- radar:end -->
