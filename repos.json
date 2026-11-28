@@ -128,22 +128,6 @@
     "added": "2026-11-28"
   },
   {
-    "repo": "gimp-mcp/gimp-mcp",
-    "url": "https://github.com/gimp-mcp/gimp-mcp",
-    "description": "GIMP MCP server",
-    "language": "Python",
-    "license": "GPL-3.0",
-    "stars": 317,
-    "private": false,
-    "archived": false,
-    "why": "GIMP MCP server so an agent can do real photo edits in GIMP",
-    "tags": [
-      "image",
-      "mcp"
-    ],
-    "added": "2026-11-28"
-  },
-  {
     "repo": "backnotprop/pstack",
     "url": "https://github.com/backnotprop/pstack",
     "description": "Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering",
