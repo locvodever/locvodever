@@ -23,8 +23,8 @@ Angular developer from Vietnam, 8+ years (v5 → v20). I've shipped for teams in
 - [wanick/screen-recorder-mcp](https://github.com/wanick/screen-recorder-mcp) - MCP that records one app window, a region or a monitor to MP4
 - [transact-rs/sqlx](https://github.com/transact-rs/sqlx) - Async Rust SQL with compile-time checked queries and no DSL
 - [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) - Shared memory hub for agents: chat, skills, LLM wiki and code graph in one place
-- [Takinggg/watch-mcp](https://github.com/Takinggg/watch-mcp) - Lets an agent watch a video or screen recording, with timestamps and a local transcript
+- [sasyevadam01/videolearn](https://github.com/sasyevadam01/videolearn) - MCP that gives Claude a screen recording's speech, frames and pointer position
 
-[All 33 on the radar](RADAR.md)
+[All 32 on the radar](RADAR.md)
 
 <!-- radar:end -->
